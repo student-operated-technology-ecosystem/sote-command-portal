@@ -1,0 +1,16 @@
+name: Approved knowledge validation
+on:
+  pull_request:
+    paths:
+      - 'knowledge/approved/**'
+      - 'scripts/build-approved-catalog.py'
+      - '.github/workflows/approved-knowledge-check.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/build-approved-catalog.py
+      - run: git diff --exit-code -- knowledge/approved/catalog.json
