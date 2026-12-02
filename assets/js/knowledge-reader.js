@@ -2,7 +2,7 @@
   const root = document.querySelector('[data-ka-reader]');
   if (!root) return;
   const params = new URLSearchParams(location.search);
-  if (params.get('source') === 'classroom') return;
+  if (['classroom','approved'].includes(params.get('source'))) return;
   const id = (params.get('id') || '').toUpperCase();
   if (!/^KA-\d{3}$/.test(id)) { root.innerHTML='<div class="callout"><h1>Article not found</h1><p>Return to the Knowledge Base and choose an available article.</p></div>'; return; }
 
