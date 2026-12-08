@@ -32,7 +32,7 @@
       '<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>' +
       '<nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">' +
       '<a'+activeFor('index.html')+' href="'+href('index.html')+'">Home</a>' +
-      '<a'+activeFor('ace-help-desk.html')+' href="'+href('ace-help-desk.html')+'">Ace Help Desk</a>' +
+      '<a'+activeFor('ace-help-desk.html')+' href="'+href('ace-help-desk.html')+'">ACE Support Command</a>' +
       '<a'+activeFor('knowledge-base.html')+' href="'+href('knowledge-base.html')+'">Knowledge Base</a>' +
       '<a'+activeFor('mission-command.html')+' href="'+href('mission-command.html')+'">Missions</a>' +
       '<a'+activeFor('ecosystem.html')+' href="'+href('ecosystem.html')+'">Explore SOTE</a>' +
