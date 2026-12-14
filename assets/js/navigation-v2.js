@@ -37,7 +37,7 @@
     '<a'+(active('knowledge','knowledge-base.html')?' class="active"':'')+' href="'+href('knowledge-base.html')+'">Knowledge</a>' +
     '<a'+(active('organization','organization.html')?' class="active"':'')+' href="'+href('organization.html')+'">Organization</a>' +
     '<a'+(active('explore','ecosystem.html')?' class="active"':'')+' href="'+href('ecosystem.html')+'">Explore</a>' +
-    '<a'+(active('helpdesk','ace-help-desk.html')?' class="active"':'')+' href="'+href('ace-help-desk.html')+'">Help Desk</a>' +
+    '<a'+(active('helpdesk','ace-help-desk.html')?' class="active"':'')+' href="'+href('ace-help-desk.html')+'">ACE Support Command</a>' +
     '<a'+(active('join','join-sote.html')?' class="active"':'')+' href="'+href('join-sote.html')+'">Join SOTE</a>' +
     '<a'+(active('portfolios','portfolios.html')?' class="active"':'')+' href="'+href('portfolios.html')+'">Student Portfolios</a>' +
     '</nav></div>';
